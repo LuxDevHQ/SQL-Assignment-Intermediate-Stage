@@ -51,7 +51,7 @@ By the end of the class, students should be able to:
 
 ---
 
-### 2. Suggested Class Flow
+### 2.Class Flow
 
 #### Part One: Foundations
 
