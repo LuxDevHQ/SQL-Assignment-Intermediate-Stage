@@ -4,7 +4,9 @@
 
 **Class Case Study.**
 
-Throughout the lesson, we will use **Green Valley Medical Centre** as our practical case study.
+Imagine a medical centre that serves hundreds of patients every day. What types of data would you expect it to collect and store?
+
+For some of our class demonstrations and assignments, we will use Green Valley Medical Centre as a practical case study. The medical centre provides outpatient, emergency, diagnostic, pharmacy, laboratory, and short-stay inpatient services. Its goal is to use data to improve patient care, increase bed capacity, reduce waiting times, and make better operational decisions.
 
 Green Valley Medical Centre provides:
 
